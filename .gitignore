@@ -1,0 +1,28 @@
+# Data & assets (download separately)
+data/
+images/
+*.csv
+*.txt
+!requirements.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Models / artifacts
+*.h5
+*.keras
+*.pkl
+*.pickle
+*.model
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
